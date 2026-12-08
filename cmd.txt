@@ -1,0 +1,15 @@
+python -m pip install nltk
+python -m pip install gTTS
+python -m pip install nltk g2p_en pyttsx3 SpeechRecognition
+
+import nltk
+
+nltk.download('punkt')
+nltk.download('punkt_tab')
+nltk.download('stopwords')
+nltk.download('wordnet')
+nltk.download('omw-1.4')
+nltk.download('averaged_perceptron_tagger')
+nltk.download('averaged_perceptron_tagger_eng')
+nltk.download('universal_tagset')
+nltk.download('cmudict')
